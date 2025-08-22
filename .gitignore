@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+CSC450-Week2-CT
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# VSCode settings
+.vscode/
+
+# Docs and screenshots (local use only)
+*.docx
+*.png
+*.jpg
+*.jpeg
